@@ -1,0 +1,22 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "Elden Ring",
+      "status": "Completed",
+      "rating": 9
+    },
+    {
+      "id": 2,
+      "title": "Baldur's Gate 3",
+      "status": "In Progress",
+      "rating": 10
+    },
+    {
+      "id": 1786904016874,
+      "title": "Hitman",
+      "status": "Not Yet Started",
+      "rating": 0
+    }
+  ]
+}
